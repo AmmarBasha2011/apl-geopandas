@@ -1,0 +1,20 @@
+{
+  "name": "geopandas",
+  "package": "geopandas",
+  "version": "1.0.0",
+  "title": "مكتبة geopandas — بيانات جغرافية مع بانداس للغة APL",
+  "description": "بيانات جغرافية مع بانداس. كلمات عربية للغة APL تلف حزمة geopandas.",
+  "entry": "geopandas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geopandas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geopandas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geopandas"
+}
